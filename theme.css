@@ -1,0 +1,27 @@
+/* Readability layer on top of the original look. Change values here. */
+:root{
+  --text:#2b2b2b;          /* all text that used to be light grey */
+  --heading:#2b2b2b;       /* titles and year labels (same tone as text) */
+  --link:#1b5e00;          /* links (was bright green) */
+  --visited:#555555;
+  --size-small:16px;       /* was 12px */
+  --size-body:19px;        /* was 10.5pt / 14px */
+  --size-medium:22px;      /* was 16pt / 18px */
+  --size-title:46px;       /* was 36px */
+  --size-list:19px;        /* year labels, lists, links */
+}
+body,li,td,p{color:var(--text)}
+a:link{color:var(--link)!important}
+a:visited{color:var(--visited)!important}
+a:hover{color:#000!important}
+/* both original greys (#cccccc and #BEC2BF) -> one dark tone */
+font[color="#cccccc" i],font[color="#BEC2BF" i],font[color="#ccc" i],
+[style*="204, 204, 204"],[style*="204,204,204"],
+font[color="#cccccc" i] *,font[color="#BEC2BF" i] *{color:var(--text)!important}
+font[size="4"],font[size="3"]{font-size:var(--size-list)!important}
+font[size="+1"]{font-size:var(--size-medium)!important}
+td,li,p,blockquote,li a,p a{font-size:var(--size-list)}
+[style*="10.5pt"],[style*="14px"]{font-size:var(--size-body)!important;line-height:1.5}
+[style*="12px"],font[size="-1"]{font-size:var(--size-small)!important}
+[style*="16pt"],[style*="18px"]{font-size:var(--size-medium)!important}
+[style*="36px"]{font-size:var(--size-title)!important}
